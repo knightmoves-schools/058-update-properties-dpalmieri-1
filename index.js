@@ -4,7 +4,7 @@ var person = {
 
 function celebrateBirthday(person){
     person.age++;
-    return person.age;
+    return person;
 }
 
 document.getElementById('result').innerHTML = celebrateBirthday(person);
